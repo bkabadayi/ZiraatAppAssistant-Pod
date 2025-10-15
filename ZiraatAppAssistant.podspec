@@ -1,0 +1,11 @@
+Pod::Spec.new do |s|
+  s.name         = "ZiraatAppAssistant"
+  s.version      = "1.0.0"
+  s.summary      = "ZiraatAppAssistant binary framework"
+  s.homepage     = "https://github.com/bkabadayi/ZiraatAppAssistant-Pod"
+  s.license      = { :type => "MIT", :file => "LICENSE" }
+  s.author       = { "Berkin Kabadayi" => "berkinkabadayi@gmail.com" }
+  s.platform     = :ios, "13.0"
+  s.vendored_frameworks = "ZiraatAppAssistant.xcframework"
+  s.source       = { :http => "https://github.com/bkabadayi/ZiraatAppAssistant-Pod/releases/download/1.0.0/ZiraatAppAssistant.xcframework.zip" }
+end

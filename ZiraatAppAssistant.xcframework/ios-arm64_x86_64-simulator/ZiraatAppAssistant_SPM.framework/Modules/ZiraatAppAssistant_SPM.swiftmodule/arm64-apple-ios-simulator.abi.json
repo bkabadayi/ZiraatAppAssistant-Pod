@@ -1,0 +1,240 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "ZiraatAppAssistant_SPM",
+    "printedName": "ZiraatAppAssistant_SPM",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ZiraatAppAssistant_SPM",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ZiraatAppAssistant_SPM"
+      },
+      {
+        "kind": "Import",
+        "name": "Alamofire",
+        "printedName": "Alamofire",
+        "declKind": "Import",
+        "moduleName": "ZiraatAppAssistant_SPM",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Var",
+        "name": "ZAA",
+        "printedName": "ZAA",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "ZiraatAppAssistant",
+            "printedName": "ZiraatAppAssistant_SPM.ZiraatAppAssistant",
+            "usr": "s:22ZiraatAppAssistant_SPM0abC0C"
+          }
+        ],
+        "declKind": "Var",
+        "usr": "s:22ZiraatAppAssistant_SPM3ZAAAA0abC0Cvp",
+        "mangledName": "$s22ZiraatAppAssistant_SPM3ZAAAA0abC0Cvp",
+        "moduleName": "ZiraatAppAssistant_SPM",
+        "declAttributes": [
+          "HasInitialValue",
+          "HasStorage",
+          "AccessControl"
+        ],
+        "isLet": true,
+        "hasStorage": true,
+        "accessors": [
+          {
+            "kind": "Accessor",
+            "name": "Get",
+            "printedName": "Get()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ZiraatAppAssistant",
+                "printedName": "ZiraatAppAssistant_SPM.ZiraatAppAssistant",
+                "usr": "s:22ZiraatAppAssistant_SPM0abC0C"
+              }
+            ],
+            "declKind": "Accessor",
+            "usr": "s:22ZiraatAppAssistant_SPM3ZAAAA0abC0Cvg",
+            "mangledName": "$s22ZiraatAppAssistant_SPM3ZAAAA0abC0Cvg",
+            "moduleName": "ZiraatAppAssistant_SPM",
+            "implicit": true,
+            "accessorKind": "get"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ZiraatAppAssistant",
+        "printedName": "ZiraatAppAssistant",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "initService",
+            "printedName": "initService(completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Foundation.Data?, (any Swift.Error)?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "(Foundation.Data?, (any Swift.Error)?)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "Foundation.Data?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Data",
+                            "printedName": "Foundation.Data",
+                            "usr": "s:10Foundation4DataV"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "(any Swift.Error)?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Error",
+                            "printedName": "any Swift.Error",
+                            "usr": "s:s5ErrorP"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22ZiraatAppAssistant_SPM0abC0C11initService10completionyy10Foundation4DataVSg_s5Error_pSgtc_tF",
+            "mangledName": "$s22ZiraatAppAssistant_SPM0abC0C11initService10completionyy10Foundation4DataVSg_s5Error_pSgtc_tF",
+            "moduleName": "ZiraatAppAssistant_SPM",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "ziraatButton",
+            "printedName": "ziraatButton",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIButton",
+                "printedName": "UIKit.UIButton",
+                "usr": "c:objc(cs)UIButton"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:22ZiraatAppAssistant_SPM0abC0C12ziraatButtonSo8UIButtonCvp",
+            "mangledName": "$s22ZiraatAppAssistant_SPM0abC0C12ziraatButtonSo8UIButtonCvp",
+            "moduleName": "ZiraatAppAssistant_SPM",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIButton",
+                    "printedName": "UIKit.UIButton",
+                    "usr": "c:objc(cs)UIButton"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:22ZiraatAppAssistant_SPM0abC0C12ziraatButtonSo8UIButtonCvg",
+                "mangledName": "$s22ZiraatAppAssistant_SPM0abC0C12ziraatButtonSo8UIButtonCvg",
+                "moduleName": "ZiraatAppAssistant_SPM",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:22ZiraatAppAssistant_SPM0abC0C",
+        "mangledName": "$s22ZiraatAppAssistant_SPM0abC0C",
+        "moduleName": "ZiraatAppAssistant_SPM",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/berkin\/Desktop\/ZiraatAppAssistant-SPM\/ZiraatAppAssistant-SPM\/ZiraatAppAssistant_SPM.swift",
+      "kind": "StringLiteral",
+      "offset": 877,
+      "length": 22,
+      "value": "\"Ziraat'le Giriş Yap\""
+    }
+  ]
+}
