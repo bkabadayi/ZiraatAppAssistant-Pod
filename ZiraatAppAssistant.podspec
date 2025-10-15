@@ -8,5 +8,5 @@ Pod::Spec.new do |s|
   s.platform     = :ios, "13.0"
   s.vendored_frameworks = "ZiraatAppAssistant.xcframework"
   s.module_name = 'ZiraatAppAssistant_SPM'
-  s.source       = { :http => "https://github.com/bkabadayi/ZiraatAppAssistant-Pod/releases/download/1.0.0/ZiraatAppAssistant.xcframework.zip" }
+  s.source       = { :http => "https://github.com/bkabadayi/ZiraatAppAssistant-Pod/releases/download/1.0.1/ZiraatAppAssistant.xcframework.zip" }
 end
